@@ -1,2 +1,18 @@
 # git-branching-workflow
 TEN Internship Day 1 Task 1
+# Git Branching Workflows
+
+## Internship
+The Entrepreneurship Network (TEN)
+
+## Task 1
+Git Branching Workflows
+
+## Objective
+To understand Git branching, merging, merge conflicts, pull requests and semantic version tagging.
+
+## Topics Covered
+- Feature Branching
+- Merge Conflicts
+- Pull Request Review
+- Semantic Version Tagging
